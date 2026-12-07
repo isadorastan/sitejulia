@@ -4,15 +4,15 @@
 /* font-family: "Playfair Display", serif; */
 
 :root {
-  --green: #51675c;
-  --primary-color: #919587;
-  --secondary-color: #636251;
-  --suport-color: #f5f5f5;
+  --green: #6e232b;
+  --primary-color: #4b141a;
+  --secondary-color: #2f0b0f;
+  --suport-color: #eae4d8;
 }
 
 html,
 body {
-  background: #fff;
+  background: #F4F0E8;
   font-family: "Sora", sans-serif;
   color: var(--primary-color);
 }
@@ -73,7 +73,7 @@ img {
 }
 
 .accordion-button:not(.collapsed) {
-  background: #7f8376;
+  background:var(--green);
   color: white;
 }
 
@@ -221,8 +221,8 @@ header .tags li:hover {
   content: "";
   width: 42px;
   height: 100%;
-  background-color: #51675c;
-  border: 1px solid #51675c;
+  background-color: var(--green);
+  border: 1px solid var(--green);
   left: 0;
   top: 0;
   border-radius: 50%;
